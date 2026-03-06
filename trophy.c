@@ -27,6 +27,21 @@ int main() {
         }
         printf("\n");
     }
+    stars=size;
+    for(i=0;i<size;i++){
+        blank1=i;
+        for(j=0;j<blank1;j++){
+            printf(" ");
+        }
+        for(j=stars*2;j>0;j--){
+            printf("*");
+        }
+        stars-=1;
+        printf("\n");
+    }
+    for(i=0;i<size*2;i++){
+        printf("*");
+    }
 
     return 0;
 }
